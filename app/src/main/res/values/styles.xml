@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Estilos existentes como AppTheme o MaterialTheme -->
+
+    <style name="CustomLabel">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/azuloscuro</item>
+        <item name="android:layout_marginTop">8dp</item>
+    </style>
+
+    <style name="CustomEditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:background">@drawable/estilo_cajones</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textColorHint">@color/gris</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="CustomDialogStyle" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+
+
+</resources>

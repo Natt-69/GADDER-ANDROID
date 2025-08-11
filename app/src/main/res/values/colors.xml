@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="azul">#1a6f9d</color>
+    <color name="azuloscuro">#113046</color>
+    <color name="ccomentarios">#ecf0f1</color>
+    <color name="gris">#757575</color>
+    <color name="blancoFooter">#D0D0D0</color>
+    <color name="azulBtnSalida">#331E88E5</color>
+    <color name="grisclaro">#F5F5F5</color>
+</resources>

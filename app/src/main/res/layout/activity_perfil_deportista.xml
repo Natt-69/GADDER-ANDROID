@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <include
+        android:id="@+id/includeHeaderPerfil"
+        layout="@layout/header_perfiles" />
+
+    <ScrollView
+        android:id="@+id/perfilDeportistaScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/fondo"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:elevation="6dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Perfil del Deportista"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="24dp" />
+
+                <!-- Foto -->
+                <ImageView
+                    android:id="@+id/imgFotoPerfil"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ronaldinho"
+                    android:layout_marginBottom="12dp" />
+
+                <Button
+                    android:id="@+id/btnCambiarFoto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cambiar Foto"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="20dp"
+                    android:backgroundTint="@color/azul"
+                    android:textColor="@color/white" />
+
+                <!-- Campos con etiquetas visibles -->
+
+                <TextView
+                    android:text="Nombre Completo"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtNombreCompleto"
+                    android:hint="Nombre Completo"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="Número de Documento"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtDocumento"
+                    android:hint="Número de Documento"
+                    android:inputType="number"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="Fecha de Nacimiento"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtFechaNacimiento"
+                    android:hint="Fecha de Nacimiento"
+                    android:inputType="date"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="Dirección"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtDireccion"
+                    android:hint="Dirección"
+                    android:inputType="textPostalAddress"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="Teléfono"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtTelefono"
+                    android:hint="Teléfono"
+                    android:inputType="phone"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="Correo Electrónico"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtCorreo"
+                    android:hint="Correo Electrónico"
+                    android:inputType="textEmailAddress"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="EPS"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtEPS"
+                    android:hint="EPS"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="Dorsal"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtDorsal"
+                    android:hint="Dorsal"
+                    android:inputType="number"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="Alergias"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtAlergias"
+                    android:hint="Alergias"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="Nombre del Contacto de Emergencia"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtNombreContacto"
+                    android:hint="Nombre del Contacto de Emergencia"
+                    style="@style/CustomEditText" />
+
+                <TextView
+                    android:text="Teléfono del Contacto de Emergencia"
+                    android:textStyle="bold"
+                    android:textColor="@color/azuloscuro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <EditText
+                    android:id="@+id/edtTelefonoContacto"
+                    android:hint="Teléfono del Contacto de Emergencia"
+                    android:inputType="phone"
+                    style="@style/CustomEditText" />
+
+                <!-- Botón de Guardar -->
+                <Button
+                    android:id="@+id/btnGuardarCambios"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Guardar Cambios"
+                    android:layout_marginTop="24dp"
+                    android:padding="14dp"
+                    android:textColor="@color/white"
+                    android:backgroundTint="@color/azul" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/footer_2" />
+
+</LinearLayout>

@@ -1,0 +1,153 @@
+<resources>
+    <string name="app_name">Gadder</string>
+    <string name="fondo_header">Fondo jugadoras</string>
+    <string name="bienvenida">Bienvenido a GADDER</string>
+    <string name="descripciong">Gestión y Análisis Deportivo para el Desarrollo y Rendimiento</string>
+    <string name="btn1">REGISTRARSE</string>
+    <string name="btn2">INICIAR SESION</string>
+    <string name="descripcion2">Transformando el Deporte Formativo</string>
+    <string name="gadder">GADDER surge como respuesta a la necesidad de centralizar y optimizar la gestión deportiva.
+        En categorías formativas existen desafíos como la falta de sistematización en la recolección de datos y la escasa participación
+        de los padres.</string>
+    <string name="btn_vdeportistas">VER DEPORTISTAS</string>
+    <string name="btn_vequipos">EXPLORAR EQUIPOS</string>
+    <string name="comentarios">Lo que dicen nuestros usuarios</string>
+    <string name="comentario1">“GADDER ha revolucionado nuestra forma de trabajar con los jóvenes atletas.”</string>
+    <string name="nombre1">Carlos M., Entrenador</string>
+    <string name="comentario2">“Ahora puedo seguir el progreso de mi hijo de manera transparente.”</string>
+    <string name="nombre2">María L., Madre</string>
+    <string name="comentario3">“Los análisis de rendimiento me ayudan a mejorar mis habilidades.”</string>
+    <string name="nombre3">Juan P., Deportista</string>
+    <string name="preguntafooter">¿Listo para transformar tu gestión deportiva?</string>
+    <string name="btnfooter">EMPIEZA AHORA</string>
+    <string name="deportista">Deportista</string>
+    <string name="entrenador">Entrenador</string>
+    <string name="resgistraseComo">¿Cómo deseas registrarte?</string>
+    <string name="btnCancelar">Cancelar</string>
+    <string name="registroE">Registro de Entrenador</string>
+    <string name="nombre">Nombre completo</string>
+    <string name="ndocumento">Número de documento</string>
+    <string name="fechaNacimiento">Fecha de nacimiento</string>
+    <string-array name="genero">
+        <item>Seleccione</item>
+        <item>MASCULINO</item>
+        <item>FEMENINO</item>
+    </string-array>
+    <string name="direccion">Dirección</string>
+    <string name="telefono">Teléfono</string>
+    <string name="especialidad">Especialidad</string>
+    <string name="certificacio">Certificación</string>
+    <string name="experiencia">Experiencia</string>
+    <string name="correo">Correo electrónico</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="btnRegistrar">Registrar</string>
+    <string name="gadder1">GADDER</string>
+    <string name="descripcionFooter">Tu plataforma de entrenamiento personal para alcanzar tus objetivos de fitness</string>
+    <string name="enlaces">Enlaces</string>
+    <string name="inicioFooter">Inicio</string>
+    <string name="ayudaFooter">Ayuda</string>
+    <string name="contactoFooter">Contacto</string>
+    <string name="privacidadFoooter">Privacidad</string>
+    <string name="correoGadderF">gadderequipo@gmail.com</string>
+    <string name="telefonoFooter">+1 (555) 123-4567</string>
+    <string name="copyrightFooter">© 2025 Gadder. Todos los derechos reservados.</string>
+    <string name="genero">Género</string>
+    <string-array name="roles">
+        <item>Iniciar como</item>
+        <item>Entrenador</item>
+        <item>Deportista</item>
+    </string-array>
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="seleccion_rol">Seleccione su Rol</string>
+    <string name="ing_correo">Ingrese su Correo</string>
+    <string name="ing_contrasena">Ingrese su Contraseña</string>
+    <string name="olvido_contrasena">¿Olvidaste tu contraseña?</string>
+    <string name="_2025_gadder">© 2025 GADDER</string>
+    <string name="descripcion_footer">Entrena. Conecta. Evoluciona.</string>
+    <string name="t_lesiones_despues">Registro de Lesiones Después</string>
+    <string name="nombrePerfil">Nombre Completo</string>
+    JuanDavidJ-actualizaciones
+    <string name="registro_deportista">Registro Deportista</string>
+    <string-array name="genero_deportista">
+        <item>MASCULINO</item>
+        <item>FEMENINO</item>
+    </string-array>
+
+    <string-array name="posicion">
+        <item>CENTRAL</item>
+        <item>REMATADOR</item>
+        <item>LIBERO</item>
+        <item>ARMADOR</item>
+        <item>ZAGUERO DERECHO</item>
+        <item>ZAGUERO IZQUIERDO</item>
+    </string-array>
+
+    <string-array name="tipo_sangre">
+        <item>B+</item>
+        <item>B-</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>O+</item>
+        <item>O-</item>
+    </string-array>
+
+    <string-array name="parentesco">
+        <item>PADRE</item>
+        <item>MADRE</item>
+        <item>HERMANO</item>
+        <item>HERMANA</item>
+        <item>TUTOR LEGAL</item>
+    </string-array>
+
+    <string name="notificaciones">Notificaciones</string>
+    <string name="cronograma">Cronograma</string>
+    <string name="perfil">Perfil</string>
+    <string name="inicio">Inicio</string>
+    <string name="miPerfil">Mi Perfil</string>
+    <string name="menu">Menú</string>
+    master
+    <string name="menu_equipo">Equipo</string>
+    <string name="menu_lesiones">Lesiones</string>
+    <string name="menu_plan">Plan entrenamiento</string>
+    <string name="menu_eval">Evaluaciones</string>
+    <string name="menu_asistencia">Asistencia</string>
+    <string name="title_activity_menu_lateeral">MenuLateeral</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="cerrarSesion">Cerrar Sesión</string>
+
+    <string name="nombreEjercicio">Nombre del Ejercicio</string>
+    <string name="Descripcion">Descripcion</string>
+    <string name="tipoEjercicio">Tipo de Ejercicio</string>
+    <string-array name="tipoEjer">
+        <item>Seleccione</item>
+        <item>CALENTAMIENTO</item>
+        <item>TECNICO</item>
+        <item>FISICO</item>
+        <item>TACTICO</item>
+        <item>RECUPERACION</item>
+    </string-array>
+    <string name="Guardar">Guardar</string>
+    <string-array name="tipoEjer2">
+        <item>Seleccione</item>
+        <item>CALENTAMIENTO</item>
+        <item>TECNICO</item>
+        <item>FISICO</item>
+        <item>TACTICO</item>
+        <item>RECUPERACION</item>
+    </string-array>
+    <string name="ejercicio">Ejercicio De</string>
+    <string name="tipos">No hay ejercicios de este tipo.</string>
+    <string name="sesion">Crear Sesion</string>
+
+</resources>

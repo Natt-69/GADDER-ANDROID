@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FC"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <include layout="@layout/header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/fondo"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:elevation="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/registro_deportista"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro"
+                android:layout_gravity="center"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Nombre -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nombre"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/nombre"
+                android:inputType="textPersonName"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Documento -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ndocumento"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtDocumento"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/ndocumento"
+                android:inputType="number"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Fecha de nacimiento -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/fechaNacimiento"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtFechaNacimiento"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/fechaNacimiento"
+                android:inputType="date"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Género -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/genero"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <Spinner
+                android:id="@+id/spinnerGenero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/genero"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:backgroundTint="@color/gris" />
+
+            <!-- Dirección -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/direccion"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtDireccion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/direccion"
+                android:inputType="textPostalAddress"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Teléfono -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/telefono"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtTelefono"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/telefono"
+                android:inputType="phone"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Correo electrónico -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Correo electrónico"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtCorreo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Correo electrónico"
+                android:inputType="textEmailAddress"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- EPS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EPS"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtEPS"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="EPS"
+                android:inputType="text"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Dorsal -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dorsal"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtDorsal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Dorsal"
+                android:inputType="number"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Alergias -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alergias"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtAlergias"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Alergias"
+                android:inputType="text"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Nombre contacto emergencia -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre contacto de emergencia"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtContactoEmergencia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nombre contacto de emergencia"
+                android:inputType="textPersonName"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Teléfono contacto emergencia -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Teléfono contacto de emergencia"
+                android:textStyle="bold"
+                android:textColor="@color/azuloscuro" />
+            <EditText
+                android:id="@+id/edtTelefonoEmergencia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Teléfono contacto de emergencia"
+                android:inputType="phone"
+                android:padding="12dp"
+                android:background="@drawable/estilo_cajones"
+                android:textColorHint="@color/gris"
+                android:textColor="@color/black"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Botón registrar -->
+            <Button
+                android:id="@+id/btnRegistrarDeportista"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btnRegistrar"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/azul"
+                android:padding="14dp" />
+        </LinearLayout>
+
+        <include layout="@layout/footer" />
+
+    </LinearLayout>
+</ScrollView>
